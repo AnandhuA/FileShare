@@ -1,0 +1,89 @@
+{
+    "examId": "2",
+    "examName": "name",
+    "totalTime": "2:00Hr",
+    "isSection": "Y/N",
+    "sectionCount": "4",
+    "sections": {
+        "section1": {
+            "sectionTime": "12",
+            "totalQuestions": "3",
+            "Q1": {
+                "question ": "what is this ??",
+                "mark": "5",
+                "negtiveMark ": "1",
+                "opt": {
+                    "a": "12",
+                    "b": "34",
+                    "c": "4",
+                    "d": "32"
+                },
+                "corretAnswer": "b"   
+            },
+            "q2": {
+                "question ": "what is this ??",
+                "mark": "5",
+                "negtiveMark ": "1",
+                "opt": {
+                    "a": "12",
+                    "b": "34",
+                    "c": "4",
+                    "d": "32"
+                },
+                "corretAnswer": "b"
+            },
+            "q3": {
+                "question ": "what is this ??",
+                "mark": "5",
+                "negtiveMark ": "1",
+                "opt": {
+                    "a": "12",
+                    "b": "34",
+                    "c": "4",
+                    "d": "32"
+                },
+                "corretAnswer": "b"
+            }
+        },
+        "section2": {
+            "sectionTime": "12",
+            "totalQuestions": "3",
+            "Q1": {
+                "question ": "what is this ??",
+                "mark": "5",
+                "negtiveMark ": "1",
+                "opt": {
+                    "a": "12",
+                    "b": "34",
+                    "c": "4",
+                    "d": "32"
+                },
+                "corretAnswer": "b"
+            },
+            "q2": {
+                "question ": "what is this ??",
+                "mark": "5",
+                "negtiveMark ": "1",
+                "opt": {
+                    "a": "12",
+                    "b": "34",
+                    "c": "4",
+                    "d": "32"
+                },
+                "corretAnswer": "b"
+            },
+            "q3": {
+                "question ": "what is this ??",
+                "mark": "5",
+                "negtiveMark ": "1",
+                "opt": {
+                    "a": "12",
+                    "b": "34",
+                    "c": "4",
+                    "d": "32"
+                },
+                "corretAnswer": "b"
+            }
+        }
+    }
+}
